@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual env
+venv/
+.venv/
+
+# Streamlit secrets - NEVER commit
+.streamlit/secrets.toml
+
+# macOS
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+
+# Stray pip artifact
+=*
